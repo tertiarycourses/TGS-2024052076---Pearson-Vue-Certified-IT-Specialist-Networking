@@ -1,0 +1,29 @@
+# WSQ assessment materials (confidential — never pushed to GitHub, Google Drive only)
+/assessment/
+/assessment\ /
+
+# Source material the project was derived from — not ours to republish
+**/reference/
+# ...but keep skill reference implementations (builder scripts, fixtures)
+!.claude/skills/**/reference/
+!.claude/skills/**/reference/**
+
+# Distribution archives (rebuildable — never pushed to GitHub)
+*.zip
+
+# Secrets / env
+courseware/.env
+.env
+.env.*
+*.pem
+*.key
+
+# OS / editor junk
+.DS_Store
+**/.DS_Store
+~$*
+*.tmp
+*.lock
+
+# Playwright MCP scratch
+.playwright-mcp/

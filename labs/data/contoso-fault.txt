@@ -1,0 +1,33 @@
+CONTOSO HELPDESK — FAULT REPORT
+================================
+Ticket: HD-20418
+Reported by: Priya (Staff laptop, STAFF VLAN 10)
+Symptom: "I have no internet. Nothing loads in the browser."
+
+--- Captured on the faulty machine ---
+
+C:\> ipconfig
+Windows IP Configuration
+
+Ethernet adapter Ethernet:
+   Connection-specific DNS Suffix  . :
+   Autoconfiguration IPv4 Address. . : 169.254.12.7
+   Subnet Mask . . . . . . . . . . . : 255.255.0.0
+   Default Gateway . . . . . . . . . :
+
+C:\> ping 127.0.0.1
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+C:\> ping 8.8.8.8
+PING: transmit failed. General failure.
+
+C:\> ping www.tertiarycourses.com.sg
+Ping request could not find host www.tertiarycourses.com.sg.
+
+--- A healthy machine on the same VLAN, for comparison ---
+
+C:\> ipconfig
+   IPv4 Address. . . . . . . . . . . : 192.168.10.54
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 192.168.10.1

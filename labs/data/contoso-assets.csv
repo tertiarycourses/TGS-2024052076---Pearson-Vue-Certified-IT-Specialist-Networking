@@ -1,0 +1,11 @@
+Device,IP,Role,VLAN,Owner,Notes
+SW-CONTOSO-01,192.168.30.10,Managed switch,30 (mgmt),IT,Core access switch
+RT-CONTOSO-01,192.168.10.1,Router/firewall,gateway,IT,Default gateway + NAT to ISP
+AP-TRAIN-01,192.168.30.11,Wireless AP,30 (mgmt),IT,Training-room Wi-Fi
+SRV-FILE-01,192.168.30.10,File server,30,IT,Staff shared files (SMB 445)
+SRV-DNS-01,192.168.30.53,DNS/DHCP server,30,IT,Name resolution + DHCP
+PC-STAFF-50,192.168.10.50,Staff laptop,10,Finance,Handles payroll
+PC-STAFF-52,192.168.10.52,Staff laptop,10,Ops,
+PC-ADMIN-60,192.168.10.60,Admin laptop,10,IT,Domain admin workstation
+PRN-STAFF-01,192.168.10.90,Printer,10,Facilities,
+WEB-DMZ-01,192.168.50.10,Public web proxy,50 (DMZ),IT,Internet-facing
