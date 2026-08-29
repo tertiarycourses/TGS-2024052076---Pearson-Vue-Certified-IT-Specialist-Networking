@@ -109,7 +109,7 @@ ASSESSMENT = dict(
 )
 
 RECOMMENDED_COURSES = [
-    "WSQ - AI for Network Security (TGS-2024051414)",
+    "WSQ - AI for Network Security",
     "WSQ - Fundamentals of Cyber Security",
     "WSQ - Python Machine Learning with Scikit-Learn",
 ]
