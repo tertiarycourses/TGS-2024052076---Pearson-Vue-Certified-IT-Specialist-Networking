@@ -27,3 +27,7 @@ courseware/.env
 
 # Playwright MCP scratch
 .playwright-mcp/
+
+# Python bytecode
+__pycache__/
+*.pyc
